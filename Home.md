@@ -52,5 +52,13 @@ For balance, the ATM display shows text that says "Your account balance is 10,00
 
 [Balance](https://youtu.be/EB1dudyzhEg)
 
+When I select the transfer option, the ATM will start initializing a transfer. 
+
+[Transfer](https://youtu.be/sOtmIG3zHc0)
+
+Finally, if the user selects the exit option, the ATM will say goodbye and tell them to take their card.
+
+[Exit](https://youtu.be/ye_hTeY6ISY)
+
 
 
