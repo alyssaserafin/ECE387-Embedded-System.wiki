@@ -1,6 +1,7 @@
 Welcome to the ECE387-Embedded-System wiki!
 
 **Introduction**
+
 In this project, I used the Arduino IDE and Arduino parts to prototype an ATM. The ATM performs basic bank transactions such as deposits, withdrawals, displaying balance, and transferring money. 
 
 **Design**
@@ -12,6 +13,8 @@ In this project, I used the Arduino IDE and Arduino parts to prototype an ATM. T
 [Arduino Board](https://cdn.sparkfun.com//assets/parts/6/3/4/3/11021-04.jpg)
 
 [LCD](https://hackster.imgix.net/uploads/attachments/1112071/16x2_lcd_kwAbpGhqII.png?auto=compress%2Cformat&w=1280&h=960&fit=max)
+
+Why do we need a potentiometer? It adjusts the bias level, or contrast/brightness, of the screen. 
 
 
 
