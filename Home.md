@@ -2,6 +2,8 @@ Welcome to the ECE387-Embedded-System wiki!
 
 **Introduction**
 
+An Automated Teller Machine is an electronic banking outlet that allows customers to complete basic transactions without the aid of a branch representative or teller. Anyone with a credit card or debit card can access cash at most ATMs.
+
 In this project, I used the Arduino IDE and Arduino parts to prototype an ATM. The ATM performs basic bank transactions such as deposits, withdrawals, displaying balance, and transferring money. I will be running this using my pretend bank account that has an initial balance of $10,000 and a pin number of 5222. Please note that number signs (#) are used in place of $. 
 
 **Design**
