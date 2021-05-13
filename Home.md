@@ -13,6 +13,8 @@ The only thing I changed from this photo is that I used analog pin A4 instead of
 
 [How do keypads work?](https://www.electroschematics.com/arduino-with-keypad/)
 
+[Keypads with Arduino](https://www.allaboutcircuits.com/projects/use-a-keypad-with-your-arduino/)
+
 [Arduino Board](https://cdn.sparkfun.com//assets/parts/6/3/4/3/11021-04.jpg)
 
 [LCD](https://hackster.imgix.net/uploads/attachments/1112071/16x2_lcd_kwAbpGhqII.png?auto=compress%2Cformat&w=1280&h=960&fit=max)
