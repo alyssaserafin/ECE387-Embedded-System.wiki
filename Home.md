@@ -2,7 +2,7 @@ Welcome to the ECE387-Embedded-System wiki!
 
 **Introduction**
 
-In this project, I used the Arduino IDE and Arduino parts to prototype an ATM. The ATM performs basic bank transactions such as deposits, withdrawals, displaying balance, and transferring money. 
+In this project, I used the Arduino IDE and Arduino parts to prototype an ATM. The ATM performs basic bank transactions such as deposits, withdrawals, displaying balance, and transferring money. I will be running this using my pretend bank account that has an initial balance of $10,000 and a pin number of 5222. Please note that number signs (#) are used in place of $. 
 
 **Design**
 
@@ -37,6 +37,20 @@ After the correct pin is entered, the LCD display welcomes me and displays five 
 4. Transfer
 5. Exit
 
+The initial account balance is always $10,000. 
+
+For withdrawals, the ATM gives six options for how much money I want to take out: $1,000, $2,000, $5,000, $10,000, $20,000, or other.
+I then select how much I want to withdrawal, and the ATM displays my new account balance. 
+
+[Withdrawal ](https://youtu.be/JB6-QlcBLfo)
+
+For deposits, the ATM gives six options for how much money I want to deposit: $20, $50, $100, $200, $500, $1000. I then select the amount that I want to deposit, and the ATM displays my new account balance. 
+
+[Deposit](https://youtu.be/sEu58ZguKC0)
+
+For balance, the ATM display shows text that says "Your account balance is 10,000"
+
+[Balance](https://youtu.be/EB1dudyzhEg)
 
 
 
